@@ -169,7 +169,7 @@ body {
   background-color: var(--white);
   border: solid 1px var(--grey-950);
   border-radius: 1.25rem;
-  gap: var(--spacing-100);
+  gap: var(--spacing-150);
   box-shadow: 0.5rem 0.5rem;
 }
 
