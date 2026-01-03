@@ -169,9 +169,11 @@ body {
   background-color: var(--white);
   border: solid 1px var(--grey-950);
   border-radius: 1.25rem;
+  gap: var(--spacing-100);
+  box-shadow: 0.5rem 0.5rem;
 }
 
-@media (min-height: 50rem) {
+@media (min-width: 50rem) {
   .card {
     width: 384px;
   }
@@ -208,4 +210,10 @@ body {
 
 .author-img {
   width: 1.5rem;
+}
+
+.blog-info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-100);
 }
