@@ -162,12 +162,28 @@ body {
 }
 
 .card {
-  max-width: 327px;
-  width: 80%;
+  width: 327px;
   display: flex;
   flex-direction: column;
   padding: var(--spacing-300);
   background-color: var(--white);
   border: solid 1px var(--grey-950);
   border-radius: 1.25rem;
+}
+
+@media (min-height: 50rem) {
+  .card {
+    width: 384px;
+  }
+}
+
+/* Utility */
+
+.blog-title {
+  color: var(--grey-950);
+  text-decoration: none;
+}
+
+.blog-description {
+  color: var(--grey-500);
 }
