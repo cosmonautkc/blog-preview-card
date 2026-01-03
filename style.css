@@ -187,3 +187,11 @@ body {
 .blog-description {
   color: var(--grey-500);
 }
+
+.blog-type {
+  width: fit-content;
+  padding: var(--spacing-50) var(--spacing-150);
+  background: var(--yellow);
+  border: none;
+  border-radius: 5px;
+}
